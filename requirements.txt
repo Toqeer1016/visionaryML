@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+numpy
+pandas
+scikit-learn
+joblib
+matplotlib
+seaborn
+# Optional, remove if not needed
+xgboost
